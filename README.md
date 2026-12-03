@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35807778/README.md)
 # Climate Stance Detection for Hindi and Bengali
 
 An AI-based NLP application that classifies Hindi and Bengali comments
